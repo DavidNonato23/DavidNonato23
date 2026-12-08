@@ -1,73 +1,59 @@
-# React + TypeScript + Vite
+# David Nonato
+**Analista de Cibersegurança | Governança, Risco e Conformidade (GRC) | SecOps**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Salvador, BA — Brasil • [LinkedIn](https://linkedin.com/in/david-nonato49913032b) • [E-mail](mailto:davidnonato2022@gmail.com) • [Demonstração Técnica (YouTube)](https://youtu.be/YMrGiugaOqo)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Resumo Executivo
 
-## React Compiler
+Profissional de Tecnologia da Informação com formação em **Defesa Cibernética** e certificação **Certified GRC Professional (CGRCP)**. Atuo na interseção entre **segurança defensiva, operações de segurança (SecOps) e conformidade regulatória**, com foco na proteção de infraestruturas críticas, resposta automatizada a incidentes e redução de riscos operacionais.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Possuo sólida base em redes, administração de sistemas e *hardening*, aliada ao desenvolvimento de soluções próprias em Python e Inteligência Artificial aplicada para otimizar processos de auditoria, monitoramento contínuo e tomada de decisão.
 
-## Expanding the ESLint configuration
+* **Especialidades:** Hardening de Ambientes (Windows/Linux), Análise de Vulnerabilidades, Resposta a Incidentes (SOC/SOAR) e Threat Intelligence.
+* **Governança & Compliance:** Adequação e auditoria baseadas na **LGPD**, **ISO/IEC 27001**, **ISO 31000** e **NIST Cybersecurity Framework (CSF)**.
+* **Eficiência Operacional:** Desenvolvimento de ferramentas internas de automação que reduziram em **90%** o tempo de emissão de relatórios técnicos e de fiscalização.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Projeto Principal
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+#### [VanguardSec AI — Global Command SOC & SOAR](https://github.com/DavidNonato23/monitoramento-soc-ia)
+Plataforma *agentless* de SecOps, Threat Intelligence e resposta automatizada a incidentes, projetada para estruturar operações de segurança eficientes e de baixo custo.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* **Análise Cognitiva & Compliance:** Pipeline multi-tier utilizando LLMs locais (*Ollama*) para enriquecimento de Indicadores de Comprometimento (IoCs), avaliação de conformidade (LGPD / ISO 27001) e geração automatizada de playbooks SOAR.
+* **Centro de Comando & Contenção:** Interface operacional desenvolvida em *Streamlit* com triagem de incidentes em tempo real e mecanismo de contenção imediata (*Kill Switch*) integrado ao firewall (`UFW`).
+* **Telemetria Agentless:** Coleta remota segura de logs e métricas de saúde em servidores Linux e Windows via `SSH/Paramiko`, `WinRM/PyWinRM` e `psutil`.
+* **ChatOps & Relatórios Executivos:** Notificações críticas via Telegram e geração automatizada de relatórios gerenciais em PDF com visualização de dados (`Plotly`).
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Competências Técnicas
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+| Domínio | Tecnologias, Frameworks & Práticas |
+| :--- | :--- |
+| **SecOps & Segurança Defensiva** | Hardening (Windows/Linux), Gestão de Vulnerabilidades, SOC/SOAR, Threat Intelligence, Resposta a Incidentes, UFW, SSH, WinRM |
+| **GRC & Auditoria** | LGPD, ISO/IEC 27001, ISO 31000, NIST CSF, Gestão de Riscos, Conformidade e Governança Corporativa |
+| **Cloud, Redes & Infraestrutura** | Microsoft Azure, AWS, Google Cloud, Redes (TCP/IP, DNS, DHCP), Docker, Infrastructure as Code (IaC), PowerShell, Git |
+| **Desenvolvimento & Automação** | Python, Flask, Streamlit, Pandas, Paramiko, PyWinRM, Bash, SQL, Ollama (LLMs Locais), ChatOps |
+
+---
+
+### Formação Acadêmica & Certificações
+
+* **Bacharelado em Defesa Cibernética** — Estácio *(Conclusão prevista: 2027)*
+* **Certified GRC Professional (CGRCP)** — Red Team Leaders *(2026)*
+* **Network Defense** — Cisco Networking Academy
+* **Introduction to Cybersecurity** — Cisco Networking Academy
+* **Microsoft Azure Avançado e DevOps Essentials** — Santander Bootcamp de Cibersegurança
+* **Fundamentos de Computação em Nuvem** — Google Cloud
+
+---
+
+### Indicadores do GitHub
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=DavidNonato23&show_icons=true&theme=default&hide_border=true&title_color=0F172A&icon_color=1E40AF&text_color=334155&bg_color=F8FAFC" alt="Estatísticas do GitHub" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidNonato23&layout=compact&theme=default&hide_border=true&title_color=0F172A&text_color=334155&bg_color=F8FAFC" alt="Linguagens Mais Usadas" height="150" />
+</p>
