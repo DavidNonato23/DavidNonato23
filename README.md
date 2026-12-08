@@ -1,58 +1,73 @@
-# Olá, sou David Nonato! 🛡️👋
+# React + TypeScript + Vite
 
----
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-### **Um Entusiasta da Cibersegurança em Formação 🧑‍💻**
+Currently, two official plugins are available:
 
-Seja bem-vindo(a) ao meu espaço no GitHub! Sou um apaixonado por tecnologia e segurança, atualmente imerso no universo da **Cibersegurança**. 🚀 Meu foco é me tornar um Analista de Cibersegurança robusto, especialmente na área de defesa (**Blue Team, SOC, Análise de Incidentes**), contribuindo para a proteção de sistemas e a resposta eficaz a ameaças digitais. 🔒
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
----
+## React Compiler
 
-### **No que estou trabalhando e estudando? 📚💡**
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-Estou em uma jornada contínua de aprendizado e aprimoramento. Aqui estão alguns dos meus focos atuais:
+## Expanding the ESLint configuration
 
-* **Segurança Cibernética do Google (Coursera)**: Aprofundando as bases da cibersegurança. 🎓
-* **Academia de Redes Cisco**: Construindo um sólido conhecimento em redes, essencial para a segurança. 🌐
-* **Laboratórios TryHackMe & Hack The Box**: Colocando a mão na massa com desafios práticos de hacking ético e defesa. 💻🔐
-* **Fundamentos de Linux e SIEM**: Fortalecendo minhas habilidades em sistemas operacionais e ferramentas de monitoramento de segurança. 🐧📊
-* **Preparação para AWS Certified Cloud Practitioner**: Expandindo meus conhecimentos em segurança na nuvem. ☁️
-* **Estudos em Python**: Aprimorando minhas habilidades de programação para automação e análise de segurança. 🐍
-* Santander Bootcamp de Cibersegurança (DIO) |
-* * Docker Essentials (DIO), DevOps Essentials (DIO), Kubernetes para Desenvolvedores (DIO). 🐳⚙️☸️
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
 
----
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
 
-### **Minhas Conquistas e Próximos Passos ✅🎯**
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+```
 
-* **Certificados Concluídos e em Andamento**:
-    * Cisco Introdução à Cibersegurança | [Ver Credencial](https://www.credly.com/badges/b8b435cb-6d3e-45e4-b8b3-ee7cb93e50a4/public_url) 🏅
-    * Proteção de Software e Segurança de Inteligência Artificial (SantanderX). 🧠🛡️
+You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-* **Meus Projetos**: Embora este perfil não seja um repositório de projeto, você pode explorar meus trabalhos e estudos de caso mais detalhados no meu repositório dedicado ao Portfólio:
-    * [**Acesse meu Portfólio de Projetos no GitHub**](https://davidnonato23.github.io/DavidNonato23/) 📁✨
-    * Confira também meu [Guia de Estudo](https://davidnonato23.github.io/site-estudos/) com anotações e recursos. 📘
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
 
----
-
-### **Vamos Conectar! 🤝🔗**
-
-Estou sempre aberto(a) a novas conexões, discussões sobre cibersegurança e oportunidades. Sinta-se à vontade para me contatar!
-
-Meu LinkedIn : https://www.linkedin.com/in/david-nonato-49913032b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app`) 💼
-
-Email: davidnonato2022@outlook.com`) 📧
-
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SeuUsuarioGitHub&color=blue" alt="Contagem de Visualizações do Perfil">
-</p>
-
----
-
-<p align="center">
-  🚀 Obrigado(a) por visitar meu perfil! Espero que goste do que vê. 😄
-</p>
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+```
