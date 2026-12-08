@@ -1,4 +1,3 @@
-# David Nonato
 **Analista de Cibersegurança | Governança, Risco e Conformidade (GRC) | SecOps**
 
 Salvador, BA — Brasil • [LinkedIn](https://linkedin.com/in/david-nonato49913032b) • [E-mail](mailto:davidnonato2022@gmail.com) • [Demonstração Técnica (YouTube)](https://youtu.be/YMrGiugaOqo)
