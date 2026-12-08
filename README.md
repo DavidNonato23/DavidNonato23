@@ -1,59 +1,97 @@
-# David Nonato
-**Analista de Cibersegurança | Governança, Risco e Conformidade (GRC) | SecOps**
+<div align="center">
 
-Salvador, BA — Brasil • [LinkedIn](https://linkedin.com/in/david-nonato49913032b) • [E-mail](mailto:davidnonato2022@gmail.com) • [Demonstração Técnica (YouTube)](https://youtu.be/YMrGiugaOqo)
+# DAVID NONATO
+### `ANALISTA DE CIBERSEGURANÇA` • `GOVERNANÇA, RISCO E CONFORMIDADE (GRC)` • `SECOPS`
 
----
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONECTAR-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/david-nonato49913032b)
+[![E-mail](https://img.shields.io/badge/E--MAIL-CONTATO_DIRETO-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:davidnonato2022@gmail.com)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-DEMO_TÉCNICA-0F172A?style=for-the-badge&logo=youtube&logoColor=38BDF8)](https://youtu.be/YMrGiugaOqo)
+![Localização](https://img.shields.io/badge/BASE-SALVADOR_%2F_BA-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)
 
-### Resumo Executivo
-
-Profissional de Tecnologia da Informação com formação em **Defesa Cibernética** e certificação **Certified GRC Professional (CGRCP)**. Atuo na interseção entre **segurança defensiva, operações de segurança (SecOps) e conformidade regulatória**, com foco na proteção de infraestruturas críticas, resposta automatizada a incidentes e redução de riscos operacionais.
-
-Possuo sólida base em redes, administração de sistemas e *hardening*, aliada ao desenvolvimento de soluções próprias em Python e Inteligência Artificial aplicada para otimizar processos de auditoria, monitoramento contínuo e tomada de decisão.
-
-* **Especialidades:** Hardening de Ambientes (Windows/Linux), Análise de Vulnerabilidades, Resposta a Incidentes (SOC/SOAR) e Threat Intelligence.
-* **Governança & Compliance:** Adequação e auditoria baseadas na **LGPD**, **ISO/IEC 27001**, **ISO 31000** e **NIST Cybersecurity Framework (CSF)**.
-* **Eficiência Operacional:** Desenvolvimento de ferramentas internas de automação que reduziram em **90%** o tempo de emissão de relatórios técnicos e de fiscalização.
+</div>
 
 ---
 
-### Projeto Principal
+### `01` // IDENTIDADE OPERACIONAL
 
-#### [VanguardSec AI — Global Command SOC & SOAR](https://github.com/DavidNonato23/monitoramento-soc-ia)
-Plataforma *agentless* de SecOps, Threat Intelligence e resposta automatizada a incidentes, projetada para estruturar operações de segurança eficientes e de baixo custo.
+> [!NOTE]
+> **Foco Estratégico:** Segurança Defensiva (*Blue Team*), Operações de Segurança (SOC/SIEM), Automação SOAR e Conformidade Regulatória (LGPD / ISO 27001).
 
-* **Análise Cognitiva & Compliance:** Pipeline multi-tier utilizando LLMs locais (*Ollama*) para enriquecimento de Indicadores de Comprometimento (IoCs), avaliação de conformidade (LGPD / ISO 27001) e geração automatizada de playbooks SOAR.
-* **Centro de Comando & Contenção:** Interface operacional desenvolvida em *Streamlit* com triagem de incidentes em tempo real e mecanismo de contenção imediata (*Kill Switch*) integrado ao firewall (`UFW`).
-* **Telemetria Agentless:** Coleta remota segura de logs e métricas de saúde em servidores Linux e Windows via `SSH/Paramiko`, `WinRM/PyWinRM` e `psutil`.
-* **ChatOps & Relatórios Executivos:** Notificações críticas via Telegram e geração automatizada de relatórios gerenciais em PDF com visualização de dados (`Plotly`).
+```yaml
+analista: "David Nonato Pereira dos Santos de Jesus"
+status: "Ativo — Operações N2, Infraestrutura & Engenharia SecOps"
+certificacao_chave: "Certified GRC Professional (CGRCP)"
+graduacao: "Bacharelado em Defesa Cibernética — Estácio (Conclusão: 2027)"
+diferencial: "Integração entre monitoramento SIEM/infraestrutura, automação e auditoria GRC"
+```
 
----
+Profissional de Tecnologia da Informação focado na interseção entre **engenharia de segurança defensiva** e **governança corporativa**. Experiência prática na proteção de infraestruturas de rede, *hardening* de servidores, monitoramento contínuo com **Wazuh (SIEM/XDR)** e **Zabbix**, análise de vulnerabilidades e desenvolvimento de automações em Python que reduzem falhas humanas e tempo de resposta a incidentes.
 
-### Competências Técnicas
-
-| Domínio | Tecnologias, Frameworks & Práticas |
-| :--- | :--- |
-| **SecOps & Segurança Defensiva** | Hardening (Windows/Linux), Gestão de Vulnerabilidades, SOC/SOAR, Threat Intelligence, Resposta a Incidentes, UFW, SSH, WinRM |
-| **GRC & Auditoria** | LGPD, ISO/IEC 27001, ISO 31000, NIST CSF, Gestão de Riscos, Conformidade e Governança Corporativa |
-| **Cloud, Redes & Infraestrutura** | Microsoft Azure, AWS, Google Cloud, Redes (TCP/IP, DNS, DHCP), Docker, Infrastructure as Code (IaC), PowerShell, Git |
-| **Desenvolvimento & Automação** | Python, Flask, Streamlit, Pandas, Paramiko, PyWinRM, Bash, SQL, Ollama (LLMs Locais), ChatOps |
+* **Impacto Mensurável:** Criação de aplicação web em **Python + Flask** que **reduziu em 90% o tempo de emissão** de relatórios técnicos e de fiscalização em ambiente corporativo.
+* **Governança Aplicada:** Tradução de requisitos da **LGPD**, **ISO/IEC 27001**, **ISO 31000** e **NIST CSF** em controles técnicos auditáveis e playbooks automatizados.
 
 ---
 
-### Formação Acadêmica & Certificações
+### `02` // PROJETO DE DESTAQUE: VANGUARDSEC AI
 
-* **Bacharelado em Defesa Cibernética** — Estácio *(Conclusão prevista: 2027)*
-* **Certified GRC Professional (CGRCP)** — Red Team Leaders *(2026)*
-* **Network Defense** — Cisco Networking Academy
-* **Introduction to Cybersecurity** — Cisco Networking Academy
-* **Microsoft Azure Avançado e DevOps Essentials** — Santander Bootcamp de Cibersegurança
-* **Fundamentos de Computação em Nuvem** — Google Cloud
+> [!IMPORTANT]
+> **Global Command SOC & SOAR:** Plataforma *agentless* desenvolvida para viabilizar monitoramento contínuo, Threat Intelligence e resposta automatizada a incidentes em pequenas e médias empresas com soberania de dados.
+
+```text
+┌───────────────────────────┐      ┌───────────────────────────┐      ┌───────────────────────────┐
+│   1. TELEMETRIA REMOTA    │      │   2. MOTOR COGNITIVO IA   │      │  3. CONTENÇÃO & REPORTE   │
+├───────────────────────────┤      ├───────────────────────────┤      ├───────────────────────────┤
+│ • Linux via SSH/Paramiko  │ ───► │ • LLMs Locais (Ollama)    │ ───► │ • Dashboard (Streamlit)   │
+│ • Windows via WinRM       │      │ • Triagem & Análise IoCs  │      │ • Kill Switch via UFW     │
+│ • Métricas via psutil     │      │ • Compliance LGPD/ISO27k  │      │ • ChatOps Telegram & PDF  │
+└───────────────────────────┘      └───────────────────────────┘      └───────────────────────────┘
+```
+
+<details>
+<summary><b>Clique para expandir os detalhes técnicos e arquiteturais do projeto</b></summary>
+<br>
+
+* **Coleta Agentless:** Extração de logs, processos e métricas de desempenho (`psutil`) sem impacto de instalação de agentes pesados nos ativos críticos, operando via `SSH/Paramiko` (Linux) e `WinRM/PyWinRM` (Windows).
+* **Pipeline Multi-Tier com IA Local:** Processamento de Indicadores de Comprometimento (IoCs) utilizando **Ollama** localmente, garantindo total privacidade e conformidade com a **LGPD** sem envio de dados sensíveis para nuvens públicas.
+* **Resposta Ativa & ChatOps:** Bloqueio imediato de IPs maliciosos via **Kill Switch (UFW)**, alertas em tempo real pelo **Telegram** e geração automatizada de relatórios executivos em PDF com gráficos **Plotly**.
+
+</details>
+
+* **Acesso ao Código-Fonte:** [`github.com/DavidNonato23/monitoramento-soc-ia`](https://github.com/DavidNonato23/monitoramento-soc-ia)
 
 ---
 
-### Indicadores do GitHub
+### `03` // MATRIZ DE COMPETÊNCIAS & STACK
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=DavidNonato23&show_icons=true&theme=default&hide_border=true&title_color=0F172A&icon_color=1E40AF&text_color=334155&bg_color=F8FAFC" alt="Estatísticas do GitHub" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidNonato23&layout=compact&theme=default&hide_border=true&title_color=0F172A&text_color=334155&bg_color=F8FAFC" alt="Linguagens Mais Usadas" height="150" />
+  <img src="https://img.shields.io/badge/Wazuh-SIEM%20%2F%20XDR-0F172A?style=flat-square&logo=wazuh&logoColor=38BDF8" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Zabbix-Monitoramento-0F172A?style=flat-square&logo=zabbix&logoColor=38BDF8" alt="Zabbix" />
+  <img src="https://img.shields.io/badge/Python-Automação-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-Hardening-0F172A?style=flat-square&logo=linux&logoColor=38BDF8" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows_Server-WinRM-0F172A?style=flat-square&logo=windows&logoColor=38BDF8" alt="Windows" />
+  <img src="https://img.shields.io/badge/Azure-Cloud-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-Cloud-0F172A?style=flat-square&logo=amazonaws&logoColor=38BDF8" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google_Cloud-GCP-0F172A?style=flat-square&logo=googlecloud&logoColor=38BDF8" alt="GCP" />
+  <img src="https://img.shields.io/badge/Docker-Containers-0F172A?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+  <img src="https://img.shields.io/badge/Ollama-Local_LLMs-0F172A?style=flat-square&logo=ollama&logoColor=38BDF8" alt="Ollama" />
 </p>
+
+| Domínio Operacional | Especialidades, Ferramentas & Frameworks |
+| :--- | :--- |
+| **SecOps & Blue Team** | **Wazuh (SIEM/XDR)**, Hardening (Windows/Linux), Análise de Vulnerabilidades, Operações SOC, Automação SOAR, Threat Intelligence, Resposta a Incidentes, Firewall (`UFW`), `SSH`, `WinRM` |
+| **Governança (GRC)** | Gestão de Riscos Corporativos, Auditoria e Garantia, **LGPD**, **ISO/IEC 27001**, **ISO 31000**, **NIST Cybersecurity Framework (CSF)** |
+| **Cloud & Infraestrutura** | **Zabbix (Monitoramento de Infraestrutura)**, Microsoft Azure, AWS, Google Cloud (GCP), Arquitetura TCP/IP, DNS, DHCP, Docker, Infrastructure as Code (IaC), PowerShell, Git |
+| **Automação & IA** | Python, Flask, Streamlit, Pandas, Paramiko, PyWinRM, Bash, SQL, Ollama (LLMs Locais), ChatOps |
+
+---
+
+### `04` // EXPERIÊNCIA & CREDENCIAIS
+
+| Período | Atuação / Certificação | Organização / Instituição |
+| :--- | :--- | :--- |
+| **Nov/2025 – Atual** | **Auxiliar de Suporte Técnico (Foco N2 / Automação)** | SalvadorPAR |
+| **Mar/2024 – Nov/2025** | **Técnico de Redes (Infraestrutura & Conectividade)** | VIP Internet |
+| **Nov/2026** | **Certified GRC Professional (CGRCP)** | Red Team Leaders |
+| **Conclusão: 2027** | **Bacharelado em Defesa Cibernética** | Estácio (Salvador - BA) |
+| **2025** | **Network Defense & Introduction to Cybersecurity** | Cisco Networking Academy |
+| **Formação Complementar** | **Microsoft Azure Avançado, DevOps Essentials & Google Cloud** | Santander Bootcamp / Google Cloud |
